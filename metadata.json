@@ -1,0 +1,6 @@
+{
+  "name": "Data Mahasiswa",
+  "description": "Aplikasi Daftar Mahasiswa dengan Filter Jurusan dan Tahun Angkatan",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
